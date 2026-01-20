@@ -1,0 +1,16 @@
+Django>=4.2
+djangorestframework
+markdown
+django-filter
+pymysql
+cryptography
+redis
+celery
+docxtpl
+chinesecalendar
+pandas
+openpyxl
+djangorestframework-simplejwt
+Pillow
+django-cors-headers
+docxcompose

@@ -1,0 +1,198 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Business Proposal</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px;
+            color: #333;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f8f9fa;
+        }
+        h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        h2 { border-bottom: 1px solid #eee; padding-bottom: 10px; margin-top: 40px; }
+        blockquote {
+            border-left: 4px solid #ddd;
+            padding-left: 16px;
+            margin-left: 0;
+            color: #666;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+    </style>
+    </head>
+    <body>
+    <h1 id="business-logic-functional-specification">业务逻辑与功能规格说明书 (Business Logic &amp; Functional Specification)</h1>
+<p><strong>项目名称：</strong> 场馆租赁财务系统 (Venue Rental Financial System - VRFS)
+<strong>角色视角：</strong> 项目经理 (Project Manager)
+<strong>版本：</strong> 1.0</p>
+<hr />
+<h2 id="1-executive-summary">1. 执行摘要 (Executive Summary)</h2>
+<p>场馆租赁财务系统 (VRFS) 是一套综合性的企业资源规划 (ERP) 解决方案，专为简化商业地产管理的复杂财务和运营流程而设计。本文件概述了针对利益相关者和开发团队的系统业务逻辑、功能需求及战略价值。</p>
+<p>该系统涵盖了场馆管理的全生命周期——从客户入驻、合同签署到自动计费、收入分析及逾期催收管理——旨在确保财务数据的准确性并大幅提升运营效率。</p>
+<p><img alt="系统仪表盘概览" src="/Users/xhh/.gemini/antigravity/brain/a5449c07-0ee3-4290-a9bf-bcc392163959/dashboard_design_1766405837165.png" /></p>
+<h2 id="2-project-background-objective">2. 项目背景与目标 (Project Background &amp; Objective)</h2>
+<p>商业场馆管理涉及合同跟踪、可变账单周期、免租期激励以及严格的逾期罚款执行等复杂环节。传统的通过人工或电子表格进行管理的方式往往导致：</p>
+<ul>
+<li><strong>收入流失：</strong> 错过账单日期或罚款计算错误。</li>
+<li><strong>运营低效：</strong> 人工生成发票和催款单据繁琐且易错。</li>
+<li><strong>数据孤岛：</strong> 缺乏对项目级绩效的集中可视化，难以进行全局把控。</li>
+</ul>
+<p><strong>项目目标：</strong> 交付一个稳健、自动化且安全的平台，能够管理复杂的客户合同，自动化核心财务计算（包括免租期逻辑和滞纳金），并提供实时的财务洞察。</p>
+<hr />
+<h2 id="3-solving-project-pain-points">3. 解决项目痛点 (Solving Project Pain Points)</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">痛点 (Pain Point)</th>
+<th style="text-align: left;">VRFS 解决方案 (How VRFS Solves It)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>复杂的合同条款</strong></td>
+<td style="text-align: left;">自动化“免租期”逻辑（例如：每合同年首月免租）及支持灵活的支付频率（季付、月付、年付、半年付）。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>人工计费错误</strong></td>
+<td style="text-align: left;">系统根据合同条款自动生成账单，完全消除人工计算误差。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>催收滞后</strong></td>
+<td style="text-align: left;">自动跟踪付款截止日期，提供“待通知”和“已逾期”状态提醒；系统根据逾期天数自动生成带有滞纳金的催款记录。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>审批瓶颈</strong></td>
+<td style="text-align: left;">实施从客户录入（员工/测试员）到审批（管理员）的数字化工作流，确保合同生效前的数据完整性与合规性。</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>权限混乱</strong></td>
+<td style="text-align: left;">模块级权限控制（管理员 vs 员工）及项目级数据隔离，确保用户只能访问其职责范围内的数据。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="4-functional-specification-business-logic">4. 功能规格与业务逻辑 (Functional Specification &amp; Business Logic)</h2>
+<h3 id="41-core-modules">4.1. 核心模块 (Core Modules)</h3>
+<h4 id="a-appsaccounts">A. 用户与权限管理 (<code>apps.accounts</code>)</h4>
+<p><img alt="系统登录界面" src="/Users/xhh/.gemini/antigravity/brain/a5449c07-0ee3-4290-a9bf-bcc392163959/login_page_design_1766405911643.png" /></p>
+<ul>
+<li><strong>角色体系：</strong></li>
+<li><strong>管理员/经理 (Admin/Manager)：</strong> 拥有所有模块的完全访问权限、审批权和系统配置权。</li>
+<li><strong>员工/测试人员 (Staff/Users)：</strong> 仅限特定工作流的访问权限（例如：发起客户录入，但无权批准）。</li>
+<li><strong>业务逻辑：</strong> 用户被分配特定的“可访问模块”（如客户管理、账单管理、统计分析）和“项目ID”，以强制执行严格的数据隔离。</li>
+</ul>
+<h4 id="b-appsbusiness">B. 客户与合同管理 (<code>apps.business</code>)</h4>
+<p><img alt="客户列表管理" src="/Users/xhh/.gemini/antigravity/brain/a5449c07-0ee3-4290-a9bf-bcc392163959/customer_list_design_1766405940831.png" /></p>
+<ul>
+<li><strong>客户入驻工作流：</strong><ol>
+<li><strong>录入：</strong> 员工输入客户详细信息（企业名称、联系人、商铺号、租赁面积）。
+<img alt="新增客户档案窗口" src="/Users/xhh/.gemini/antigravity/brain/a5449c07-0ee3-4290-a9bf-bcc392163959/customer_add_modal_design_1766406570615.png" /></li>
+<li><strong>合同设置：</strong><ul>
+<li><strong>有效期：</strong> 设置合同起止日期（例如：3年）。</li>
+<li><strong>免租规则：</strong> 配置特定的免租逻辑（例如：每合同年的第1个月为免租期）。</li>
+<li><strong>财务条款：</strong> 设定月租金、物业费、保证金（履约保证金 &amp; 装修保证金）。</li>
+</ul>
+</li>
+<li><strong>提交：</strong> 记录保存后，状态自动设置为 <code>待审批 (Pending Approval)</code>。</li>
+<li><strong>审批：</strong> 管理员审核合同条款并批准。状态更新为 <code>生效 (Active)</code>。</li>
+</ol>
+</li>
+<li><strong>逻辑校验：</strong> 系统严格禁止为 <code>待审批</code> 或 <code>已结束</code> 状态的合同生成账单。</li>
+</ul>
+<h4 id="c-appsbusinessbill">C. 财务与计费引擎 (<code>apps.business.Bill</code>)</h4>
+<p><img alt="账单管理与逾期监控" src="/Users/xhh/.gemini/antigravity/brain/a5449c07-0ee3-4290-a9bf-bcc392163959/bill_list_design_1766406019414.png" /></p>
+<ul>
+<li><strong>自动账单生成：</strong></li>
+<li>账单根据合同设定的 <code>支付频率</code>（默认为季度）自动分期生成。</li>
+<li><strong>免租期调整：</strong> 计费引擎自动识别 <code>RentFreePeriod</code> 中定义的免租时段，自动扣除相应金额或跳过该周期的计费。</li>
+<li><strong>全流程付款跟踪：</strong></li>
+<li><strong>状态流转：</strong> <code>待通知 (Pending Notify)</code> -&gt; <code>待付款 (Pending Pay)</code> -&gt; <code>已付款 (Paid)</code> 或 <code>已逾期 (Overdue)</code>。</li>
+<li><strong>截止日期监控：</strong> 系统根据 <code>deadline_date</code> 自动检测并标记逾期账单。</li>
+<li><strong>智能滞纳金/催收 (<code>DunningRecord</code>)：</strong>
+    <img alt="催缴记录管理" src="/Users/xhh/.gemini/antigravity/brain/a5449c07-0ee3-4290-a9bf-bcc392163959/dunning_record_design_1766406612037.png" /></li>
+<li><strong>日违约金率：</strong> 支持按合同配置（例如：每日 0.1%）。</li>
+<li><strong>计算逻辑：</strong> 每日扫描，若 <code>当前日期 &gt; 截止日期</code> 且状态非 <code>已付款</code>，系统计算：<code>(逾期天数 * 欠款金额 * 违约金率)</code>。</li>
+<li><strong>凭证快照：</strong> 自动生成催款单据快照，为法律诉讼或财务审计提供不可篡改的证据。</li>
+</ul>
+<h4 id="d-appssettings">D. 系统设置 (<code>apps.settings</code>)</h4>
+<p><img alt="系统项目设置" src="/Users/xhh/.gemini/antigravity/brain/a5449c07-0ee3-4290-a9bf-bcc392163959/system_settings_design_1766406477384.png" /></p>
+<ul>
+<li><strong>项目与楼宇层级：</strong> 支持多项目管理，将租赁单元（商铺）组织在特定的楼宇和项目层级下（例如：购物中心A -&gt; 1楼 -&gt; 101铺），便于分项目核算。</li>
+</ul>
+<hr />
+<h2 id="5-detailed-business-scenarios">5. 详细业务场景 (Detailed Business Scenarios)</h2>
+<h3 id="13">场景 1：“3年期+免租”复杂合同管理</h3>
+<ul>
+<li><strong>触发条件：</strong> 一个新品牌租户签署一份从2024年1月1日开始的3年租约。</li>
+<li><strong>合同规则：</strong> “租期3年，每年首月免租”。</li>
+<li><strong>系统执行：</strong></li>
+<li><strong>第1年：</strong> 系统自动生成2月-12月的租金账单（1月账单金额为0或不生成）。</li>
+<li><strong>第2年 &amp; 第3年：</strong> 重复上述逻辑，确保每年首月自动免除。</li>
+<li><strong>结果：</strong> 无需人工记忆或干预，即可确保整个合同周期的计费准确性，避免多收或漏收。</li>
+</ul>
+<h3 id="2">场景 2：严格的审批与激活流程</h3>
+<ul>
+<li><strong>触发条件：</strong> 员工 'Test2' 录入新客户 "Global Retail Inc."。</li>
+<li><strong>系统执行：</strong> 客户档案创建成功，但状态锁定为 <code>待审批</code>。此时 'Test2' 无法看到“生成账单”按钮，防止误操作。</li>
+<li><strong>管理员动作：</strong> 管理员登录后台，收到“待审批”通知。审核录入的租金和免租条款无误后，点击“批准”。</li>
+<li><strong>结果：</strong> 客户状态变更为 <code>生效</code>。计费引擎随即激活，开始根据合同规则计算首期账单。</li>
+</ul>
+<hr />
+<h2 id="6-project-advantages-strategic-value">6. 项目优势与战略价值 (Project Advantages &amp; Strategic Value)</h2>
+<ol>
+<li><strong>财务完整性 (Financial Integrity)：</strong><ul>
+<li>通过将 <code>RentFreePeriod</code>（免租期）模型直接与计费生成引擎深度耦合，彻底消除了因遗忘口头约定或人工计算错误导致的财务损失。</li>
+</ul>
+</li>
+<li><strong>高可扩展性 (Scalability)：</strong><ul>
+<li>采用模块化架构设计（业务 Business vs 设置 Settings vs 账户 Accounts），允许未来轻松扩展新的收入流（如广告位租赁费、停车费），而无需重构核心业务逻辑。</li>
+</ul>
+</li>
+<li><strong>完全可审计性 (Auditability)：</strong><ul>
+<li>每一次关键状态变更（如从 待审批 -&gt; 生效）和每一张生成的账单、每一条催款记录都被持久化在数据库中，为企业内部审计和外部合规提供了完整的审计轨迹。</li>
+</ul>
+</li>
+<li><strong>数据驱动决策 (Data-Driven Decisions)：</strong>
+    <img alt="财务数据分析中心" src="/Users/xhh/.gemini/antigravity/brain/a5449c07-0ee3-4290-a9bf-bcc392163959/finance_analysis_design_1766406443158.png" /><ul>
+<li><code>财务分析</code> 模块利用结构化的底层数据，提供“历史营收 vs 预测营收”的对比报表，赋能管理层进行更精准的现金流规划和资产估值。</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h2 id="7-technical-foundation">7. 技术基础 (Technical Foundation)</h2>
+<ul>
+<li><strong>后端核心：</strong> Python Django (利用其强大的 ORM 处理复杂的合同关系与财务模型)。</li>
+<li><strong>前端交互：</strong> React/Vite (提供高响应性的现代化仪表盘交互体验)。</li>
+<li><strong>数据存储：</strong> SQLite (开发环境) / MySQL (生产环境)，确保金融级的数据关系完整性与事务安全性。</li>
+</ul>
+    </body>
+    </html>
+    

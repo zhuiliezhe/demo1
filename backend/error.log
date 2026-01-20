@@ -1,0 +1,670 @@
+ERROR 2025-12-30 11:10:07,868 log 32748 6160347136 Internal Server Error: /api/business/bills/1/generate_document/
+ERROR 2025-12-30 11:10:07,868 log 32748 6160347136 Internal Server Error: /api/business/bills/1/generate_document/
+ERROR 2025-12-30 11:10:07,868 log 32748 6160347136 "GET /api/business/bills/1/generate_document/?doc_type=rent_notice&template_id=2&doc_format=pdf HTTP/1.1" 500 85
+ERROR 2025-12-30 11:10:07,868 log 32748 6160347136 "GET /api/business/bills/1/generate_document/?doc_type=rent_notice&template_id=2&doc_format=pdf HTTP/1.1" 500 85
+ERROR 2025-12-30 13:58:26,979 log 32748 6160347136 Internal Server Error: /api/business/bills/1/generate_document/
+ERROR 2025-12-30 13:58:26,979 log 32748 6160347136 Internal Server Error: /api/business/bills/1/generate_document/
+ERROR 2025-12-30 13:58:26,986 log 32748 6160347136 "GET /api/business/bills/1/generate_document/?doc_type=rent_notice&template_id=2&doc_format=pdf HTTP/1.1" 500 85
+ERROR 2025-12-30 13:58:26,986 log 32748 6160347136 "GET /api/business/bills/1/generate_document/?doc_type=rent_notice&template_id=2&doc_format=pdf HTTP/1.1" 500 85
+ERROR 2025-12-30 14:51:30,124 log 37810 6159626240 Internal Server Error: /api/business/bills/1/generate_document/
+ERROR 2025-12-30 14:51:30,124 log 37810 6159626240 Internal Server Error: /api/business/bills/1/generate_document/
+ERROR 2025-12-30 14:51:30,128 log 37810 6159626240 "GET /api/business/bills/1/generate_document/?doc_type=rent_notice&template_id=2&doc_format=pdf HTTP/1.1" 500 85
+ERROR 2025-12-30 14:51:30,128 log 37810 6159626240 "GET /api/business/bills/1/generate_document/?doc_type=rent_notice&template_id=2&doc_format=pdf HTTP/1.1" 500 85
+ERROR 2025-12-30 20:07:06,768 log 41394 6127874048 Internal Server Error: /api/business/bills/1/generate_document/
+ERROR 2025-12-30 20:07:06,768 log 41394 6127874048 Internal Server Error: /api/business/bills/1/generate_document/
+ERROR 2025-12-30 20:07:06,854 log 41394 6127874048 "GET /api/business/bills/1/generate_document/?doc_type=rent_notice&template_id=2&doc_format=pdf&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY5Njg4MjYxLCJpYXQiOjE3NjcwOTYyNjEsImp0aSI6IjdlODAwNTUxOTg1MTQ4YzFhODE2MmYzZDAxYmRmY2NiIiwidXNlcl9pZCI6IjEifQ.Gqz2lveYbvY1aOOALCnrERbA0mStNX4nprTLI82gbHc HTTP/1.1" 500 152
+ERROR 2025-12-30 20:07:06,854 log 41394 6127874048 "GET /api/business/bills/1/generate_document/?doc_type=rent_notice&template_id=2&doc_format=pdf&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzY5Njg4MjYxLCJpYXQiOjE3NjcwOTYyNjEsImp0aSI6IjdlODAwNTUxOTg1MTQ4YzFhODE2MmYzZDAxYmRmY2NiIiwidXNlcl9pZCI6IjEifQ.Gqz2lveYbvY1aOOALCnrERbA0mStNX4nprTLI82gbHc HTTP/1.1" 500 152
+ERROR 2026-01-05 10:05:40,654 views 4703 6127349760 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 10:05:40,662 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:05:40,662 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:05:40,663 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:05:40,663 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:06:45,539 views 4703 6127349760 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 10:06:45,540 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:06:45,540 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:06:45,541 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:06:45,541 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:07:03,659 views 4703 6127349760 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 10:07:03,661 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:07:03,661 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:07:03,661 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:07:03,661 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:09:25,686 views 4703 6127349760 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 10:09:25,688 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:09:25,688 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:09:25,688 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:09:25,688 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:11:30,052 views 4703 6127349760 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 10:11:30,055 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:11:30,055 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:11:30,056 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:11:30,056 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:13:23,433 views 4703 6161002496 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 10:13:23,434 log 4703 6161002496 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:13:23,434 log 4703 6161002496 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:13:23,435 basehttp 4703 6161002496 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:13:23,435 basehttp 4703 6161002496 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:16:12,000 views 4703 6127349760 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 10:16:12,001 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:16:12,001 log 4703 6127349760 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:16:12,001 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:16:12,001 basehttp 4703 6127349760 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:18:19,746 views 4703 6177828864 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 10:18:19,747 log 4703 6177828864 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:18:19,747 log 4703 6177828864 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:18:19,748 basehttp 4703 6177828864 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:18:19,748 basehttp 4703 6177828864 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:18:19,749 views 4703 6161002496 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 10:18:19,750 log 4703 6161002496 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:18:19,750 log 4703 6161002496 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:18:19,751 basehttp 4703 6161002496 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:18:19,751 basehttp 4703 6161002496 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:18:19,757 views 4703 6144176128 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 10:18:19,758 log 4703 6144176128 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:18:19,758 log 4703 6144176128 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 10:18:19,758 basehttp 4703 6144176128 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 10:18:19,758 basehttp 4703 6144176128 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 17:28:23,802 views 14282 6193917952 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 17:28:23,823 log 14282 6193917952 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 17:28:23,823 log 14282 6193917952 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 17:28:23,823 basehttp 14282 6193917952 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 17:28:23,823 basehttp 14282 6193917952 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 17:30:50,688 views 14282 6193917952 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 17:30:50,691 log 14282 6193917952 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 17:30:50,691 log 14282 6193917952 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 17:30:50,691 basehttp 14282 6193917952 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 17:30:50,691 basehttp 14282 6193917952 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 17:35:39,274 views 14282 6193917952 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 17:35:39,276 log 14282 6193917952 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 17:35:39,276 log 14282 6193917952 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 17:35:39,277 basehttp 14282 6193917952 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 17:35:39,277 basehttp 14282 6193917952 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 22:37:33,095 views 24855 6123499520 Login Error: 找不到指定凭据对应的有效用户
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/backend/apps/accounts/views.py", line 14, in post
+    return super().post(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/views.py", line 46, in post
+    serializer.is_valid(raise_exception=True)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/serializers.py", line 447, in run_validation
+    value = self.validate(value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 73, in validate
+    data = super().validate(attrs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework_simplejwt/serializers.py", line 57, in validate
+    raise exceptions.AuthenticationFailed(
+rest_framework.exceptions.AuthenticationFailed: 找不到指定凭据对应的有效用户
+ERROR 2026-01-05 22:37:33,105 log 24855 6123499520 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 22:37:33,105 log 24855 6123499520 Internal Server Error: /api/auth/login/
+ERROR 2026-01-05 22:37:33,105 basehttp 24855 6123499520 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-05 22:37:33,105 basehttp 24855 6123499520 "POST /api/auth/login/ HTTP/1.1" 500 54
+ERROR 2026-01-06 00:06:17,908 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:06:17,908 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:06:17,914 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102456
+ERROR 2026-01-06 00:06:17,914 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102456
+ERROR 2026-01-06 00:06:19,684 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:06:19,684 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:06:19,685 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102456
+ERROR 2026-01-06 00:06:19,685 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102456
+ERROR 2026-01-06 00:09:13,340 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:09:13,340 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:09:13,341 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102452
+ERROR 2026-01-06 00:09:13,341 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102452
+ERROR 2026-01-06 00:09:26,351 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:09:26,351 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:09:26,351 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102452
+ERROR 2026-01-06 00:09:26,351 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102452
+ERROR 2026-01-06 00:09:26,596 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:09:26,596 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:09:26,596 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102452
+ERROR 2026-01-06 00:09:26,596 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102452
+ERROR 2026-01-06 00:09:26,742 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:09:26,742 log 29266 6201044992 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 19, in create
+    self.perform_create(serializer)
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 308, in perform_create
+    if total_paid_after > bill.amount_total + 0.01:
+TypeError: unsupported operand type(s) for +: 'decimal.Decimal' and 'float'
+ERROR 2026-01-06 00:09:26,742 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102452
+ERROR 2026-01-06 00:09:26,742 basehttp 29266 6201044992 "POST /api/business/payment-records/ HTTP/1.1" 500 102452
+ERROR 2026-01-06 00:26:42,056 log 30581 8745984128 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/fields/__init__.py", line 2053, in get_prep_value
+    return int(value)
+ValueError: invalid literal for int() with base 10: 'undefined'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 38, in list
+    queryset = self.filter_queryset(self.get_queryset())
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 282, in get_queryset
+    queryset = queryset.filter(bill_id=bill_id)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/query.py", line 1438, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/query.py", line 1456, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/query.py", line 1466, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/sql/query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/sql/query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/sql/query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/sql/query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/fields/related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/fields/__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+ValueError: Field 'id' expected a number but got 'undefined'.
+ERROR 2026-01-06 00:26:42,056 log 30581 8745984128 Internal Server Error: /api/business/payment-records/
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/fields/__init__.py", line 2053, in get_prep_value
+    return int(value)
+ValueError: invalid literal for int() with base 10: 'undefined'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/rest_framework/mixins.py", line 38, in list
+    queryset = self.filter_queryset(self.get_queryset())
+  File "/Users/xhh/demo1/backend/apps/business/views.py", line 282, in get_queryset
+    queryset = queryset.filter(bill_id=bill_id)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/query.py", line 1438, in filter
+    return self._filter_or_exclude(False, args, kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/query.py", line 1456, in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/query.py", line 1466, in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/sql/query.py", line 1546, in add_q
+    clause, _ = self._add_q(q_object, self.used_aliases)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/sql/query.py", line 1577, in _add_q
+    child_clause, needed_inner = self.build_filter(
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/sql/query.py", line 1492, in build_filter
+    condition = self.build_lookup(lookups, col, value)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/sql/query.py", line 1319, in build_lookup
+    lookup = lookup_class(lhs, rhs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/lookups.py", line 27, in __init__
+    self.rhs = self.get_prep_lookup()
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/fields/related_lookups.py", line 166, in get_prep_lookup
+    self.rhs = target_field.get_prep_value(self.rhs)
+  File "/Users/xhh/demo1/.venv/lib/python3.9/site-packages/django/db/models/fields/__init__.py", line 2055, in get_prep_value
+    raise e.__class__(
+ValueError: Field 'id' expected a number but got 'undefined'.
